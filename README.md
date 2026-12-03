@@ -248,6 +248,45 @@ Here is a Flow Chart of how the Worker patrols would work ; one has a simple sho
 
 ---
 
+## 🛠️ Recent Development Progress
+
+The following updates have been added to the project during development. These are prototype mechanics and assets, so some behaviour may still need testing and integration.
+
+### 🍳 Stove Mechanic
+
+A new stove quick-time event mechanic has been added.
+
+- The player is shown a sequence of **four keys**, selected from a group of eight: **F, G, V, U, N, O, R and W**.
+- The four selected keys must be pressed in the displayed order.
+- The player has a short time limit to complete the sequence.
+- Pressing the wrong key or running out of time causes the stove sequence to fail.
+- The design intention is for failure to burn or ruin the dish, meaning the player would need to restart that recipe. This consequence still needs to be connected to the wider recipe system.
+
+**Implementation note:** The current `StoveMechanic.cs` script sets and resets the timer to **5 seconds**. The planned 2–5 second randomised time limit is not yet reflected in that script and still needs to be implemented or verified.
+
+The stove has also been added to the mechanic manager as the fourth testable mechanic.
+
+### 🔪 Chopping Mechanic Fix
+
+- Fixed an issue where the chopping board mechanic was not stopping correctly.
+- The chopping controller now progresses through four scrollbar stages, moving the knife through its chopping animation at each stage.
+
+### 🍟 Fryer Mechanic
+
+- Added a fryer mechanic controller.
+- The fryer uses a scrollbar and a timer to control the fryer cage movement.
+- The mechanic can be activated and reset through the mechanic manager.
+
+### 🎨 New UI and Fishing Sprites
+
+Added sprite assets for:
+- Scrollbar parts (`SliderPart1` and `SliderPart2`).
+- The fishing hook (`hook_1`).
+
+These assets are part of the ongoing visual development of the fishing and cooking mechanics. The artwork and presentation may be improved later.
+
+---
+
 ## 💻 My Portfolio and Development Progress
 
 This repository is being used for my Year 2 Games Development college work and to help build my programming portfolio.
