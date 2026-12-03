@@ -300,7 +300,7 @@ The mechanic takes longer than a single-action task because the player must comp
 
 A bug where the chopping board mechanic did not stop correctly has also been fixed.
 
-**Image / video placeholder:** Add a screenshot or GIF of the chopping sequence here when available.
+![Chopping mechanic screenshot](Documentation/Images/chopping-mechanic.png)
 
 ### 🍟 Fryer Mechanic
 
@@ -312,7 +312,7 @@ When the timer ends, the fryer cage automatically rises and the mini-game is com
 
 A fryer mechanic controller has been added, using a scrollbar and timer to control the cage movement. The mechanic can be activated and reset through the mechanic manager.
 
-**Image / video placeholder:** Add a screenshot or GIF showing the scrollbar, lowered fryer cage and completed cooking action here.
+![Fryer mechanic screenshot](Documentation/Images/fryer-mechanic.png)
 
 ### 🎣 Fishing QTE Mechanic
 
