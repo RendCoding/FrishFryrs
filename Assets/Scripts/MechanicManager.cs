@@ -7,6 +7,7 @@ public class MechanicManager : MonoBehaviour
     public QTEDebugController qteDebugController;
     public FryerMechanicController fryerController;
     public Chopping_Controller choppingController;
+    public StoveMechanic stoveController;
 
     void Update()
     {
@@ -18,6 +19,9 @@ public class MechanicManager : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Alpha3))
             ActivateChop();
+
+        if (Input.GetKeyDown(KeyCode.Alpha4))
+            ActivateStove();
     }
 
     public void ActivateQTE()
@@ -56,6 +60,18 @@ public class MechanicManager : MonoBehaviour
         Debug.Log("Mechanic 3: Chopping");
     }
 
+    public void ActivateStove()
+    {
+        DisableAllMechanics();
+
+        if (stoveController != null)
+            stoveController.SetStoveActive(true);
+        else
+            Debug.LogError("Stove Controller is not assigned!");
+
+        Debug.Log("Mechanic 4: Stove");
+    }
+
     public void DisableAllMechanics()
     {
         if (qteDebugController != null)
@@ -66,5 +82,8 @@ public class MechanicManager : MonoBehaviour
 
         if (choppingController != null)
             choppingController.SetChopActive(false);
+
+        if (stoveController != null)
+            stoveController.SetStoveActive(false);
     }
 }
