@@ -10,6 +10,30 @@
 
 ---
 
+## 📑 Contents
+
+- [Game Overview](#-game-overview)
+- [Main Gameplay Features](#-main-gameplay-features)
+- [Cultural Inspiration](#-cultural-inspiration)
+- [What Makes the Game Interesting?](#-what-makes-the-game-interesting)
+- [Target Audience](#-target-audience)
+- [Related Games and Inspiration](#-related-games-and-inspiration)
+- [Audience Research and Gameplay Appeal](#-audience-research-and-gameplay-appeal)
+- [Planned Gameplay Mechanics](#-planned-gameplay-mechanics)
+- [Fishing QTE Mechanic Test](#-fishing-qte-mechanic-test)
+- [Worker Patrol System](#-worker-patrol-system)
+- [Recent Development Progress](#-recent-development-progress)
+  - [Stove Mechanic](#-stove-mechanic)
+  - [Chopping Mechanic](#-chopping-mechanic)
+  - [Fryer Mechanic](#-fryer-mechanic)
+  - [Fishing QTE Mechanic](#-fishing-qte-mechanic)
+  - [New UI and Fishing Sprites](#-new-ui-and-fishing-sprites)
+- [My Portfolio and Development Progress](#-my-portfolio-and-development-progress)
+- [Current Project Status](#-current-project-status)
+- [Project Information](#-project-information)
+
+---
+
 ## 📖 Game Overview
 
 The Fish Fryer is a cosy game where players fish along the Eritrean coast, collect different fish and use them to run their own restaurant.
@@ -266,16 +290,45 @@ A new stove quick-time event mechanic has been added.
 
 The stove has also been added to the mechanic manager as the fourth testable mechanic.
 
-### 🔪 Chopping Mechanic Fix
+### 🔪 Chopping Mechanic
 
-- Fixed an issue where the chopping board mechanic was not stopping correctly.
-- The chopping controller now progresses through four scrollbar stages, moving the knife through its chopping animation at each stage.
+The chopping mechanic is a food-preparation mini-game that uses the same scrollbar-dragging idea as the fryer mechanic. The player needs to complete a sequence of four scrollbar actions to chop an ingredient.
+
+The player drags the first scrollbar down, which makes the knife move down, return upwards and then move to the left. Once that action has finished, another scrollbar appears and the player repeats the process. This continues until all **four scrollbars** have been completed.
+
+The mechanic takes longer than a single-action task because the player must complete each stage in sequence. It is also designed to prevent the player from dragging the next scrollbar before the knife has finished moving. This means the player needs to wait for the current chopping animation/action to finish before continuing.
+
+A bug where the chopping board mechanic did not stop correctly has also been fixed.
+
+**Image / video placeholder:** Add a screenshot or GIF of the chopping sequence here when available.
 
 ### 🍟 Fryer Mechanic
 
-- Added a fryer mechanic controller.
-- The fryer uses a scrollbar and a timer to control the fryer cage movement.
-- The mechanic can be activated and reset through the mechanic manager.
+The fryer mechanic is one of the simpler cooking mini-games. It is used to fry ingredients and turn them into cooked food.
+
+The player starts by dragging the scrollbar in the middle of the screen all the way down to the bottom. This makes the fryer cage lower into the fryer. The player then waits for the cooking timer to finish. The current example uses **5 seconds**, although the cooking time can vary depending on the food being prepared.
+
+When the timer ends, the fryer cage automatically rises and the mini-game is complete. The ingredient is then ready as cooked food.
+
+A fryer mechanic controller has been added, using a scrollbar and timer to control the cage movement. The mechanic can be activated and reset through the mechanic manager.
+
+**Image / video placeholder:** Add a screenshot or GIF showing the scrollbar, lowered fryer cage and completed cooking action here.
+
+### 🎣 Fishing QTE Mechanic
+
+The fishing mechanic uses a different type of mini-game: a **QTE (Quick Time Event)**. Rather than dragging a scrollbar, the player must react at the right moment.
+
+In the current test version, a green bar moves and the player must press **Space** while the green bar is inside the red target area. The visual design is still a prototype and will be updated to better match the game's final art style.
+
+The QTE also has a time limit and a limited number of attempts. There are three difficulty settings:
+
+- **Easy:** The player has 10 seconds and 3 attempts, and must successfully complete the QTE three times.
+- **Medium:** The player must successfully complete the QTE twice. Its time limit and attempt allowance are adjusted for this difficulty.
+- **Hard:** The player must successfully complete the QTE once. Its time limit and attempt allowance are adjusted for this difficulty.
+
+The difficulty changes both the time/attempt challenge and the number of successful QTE completions needed. The exact Medium and Hard time and attempt values can be added here once they are finalised.
+
+**Image / video placeholder:** Add screenshots or a GIF showing the moving green bar, red target area and the three difficulty settings here.
 
 ### 🎨 New UI and Fishing Sprites
 
