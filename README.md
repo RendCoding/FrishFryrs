@@ -31,6 +31,7 @@
 - [My Portfolio and Development Progress](#-my-portfolio-and-development-progress)
 - [Current Project Status](#-current-project-status)
 - [Project Information](#-project-information)
+- [License](#license)
 
 ---
 
@@ -378,6 +379,14 @@ As development continues, I will update this README with more information about 
 - **Project type:** Group game development project
 - **Main purpose of this repository:** College work, development documentation and portfolio evidence
 - **Target platform:** PC
+
+---
+
+## License
+
+This project uses a dual-license setup:
+* **Code:** All source code and scripts (e.g., `.cs` files) are licensed under the [MIT License](LICENSE).
+* **Assets & Documentation:** All original art, audio, models, game design documents, and notes are licensed under [CC BY 4.0](LICENSE-ASSETS).
 
 ---
 
